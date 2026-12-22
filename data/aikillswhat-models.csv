@@ -1,9 +1,10 @@
 # aikillswhat.com - AI model registry export
 # Registry of AI models tracked by the evidence pipeline (providers, release dates, provenance).
 # Scores/evidence per model: https://aikillswhat.com/models/<slug> | API: https://aikillswhat.com/api-docs
-# Generated 2026-12-22T13:33:25.146Z - 123 rows
+# Generated 2026-12-22T16:51:02.095Z - 124 rows
 slug,name,provider,provider_slug,release_date,modality,provenance,detected_at_utc,detail_url
 openai-voyager,OpenAI Voyager,OpenAI,openai,2026-12-21 15:00:00+01,,auto:provider-announcement,2026-12-21 15:08:43.124835+01,https://aikillswhat.com/models/openai-voyager
+gpt-6-2-cyber-critical,GPT-6.2 Cyber-critical,OpenAI,openai,2026-12-21 01:00:00+01,text,auto:llm-extraction,2026-12-22 15:29:50.58541+01,https://aikillswhat.com/models/gpt-6-2-cyber-critical
 gpt-ada,GPT‑Ada,OpenAI,openai,2026-12-21 01:00:00+01,text,auto:llm-extraction,2026-12-22 04:22:21.787913+01,https://aikillswhat.com/models/gpt-ada
 claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,anthropic,2026-12-21 01:00:00+01,text,auto:llm-extraction,2026-12-22 04:22:21.777416+01,https://aikillswhat.com/models/claude-sonnet-5-6
 claude-opus-5-6,Claude Opus 5.6,Anthropic,anthropic,2026-12-21 01:00:00+01,text,auto:llm-extraction,2026-12-22 04:22:21.741089+01,https://aikillswhat.com/models/claude-opus-5-6
