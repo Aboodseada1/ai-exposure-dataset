@@ -4,6 +4,13 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [refresh.py, test_refresh.py, .github/workflows/refresh.yml]
+
+concurrency:
+  group: dataset-refresh
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -11,20 +18,21 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
-      - name: fetch latest CSVs
-        run: |
-          curl -fsSL https://aikillswhat.com/data/jobs.csv -o data/aikillswhat-occupations.csv
-          curl -fsSL https://aikillswhat.com/data/models.csv -o data/aikillswhat-models.csv
-      - name: commit if changed
+        with:
+          ref: main
+      - name: Test validation rules
+        run: python3 -B -m unittest -v test_refresh
+      - name: Fetch and validate both exports against the live index
+        run: python3 -B refresh.py
+      - name: Publish one snapshot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet; then
-            git add data
-            git commit -m "hourly refresh from aikillswhat.com $(date -u '+%Y-%m-%d %H:%M UTC')"
-            git push
-          else
-            echo "no changes"
+          git add -- data/aikillswhat-occupations.csv data/aikillswhat-models.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh verified AIKillsWhat dataset $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push origin HEAD:main
           fi
