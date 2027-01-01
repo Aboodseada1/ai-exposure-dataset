@@ -1,7 +1,7 @@
 # aikillswhat.com - AI model registry export
 # Registry of AI models tracked by the evidence pipeline (providers, release dates, provenance).
 # Scores/evidence per model: https://aikillswhat.com/models/<slug> | API: https://aikillswhat.com/api-docs
-# Generated 2027-01-01T17:35:56.858Z - 115 rows
+# Generated 2027-01-01T20:44:11.549Z - 116 rows
 slug,name,provider,provider_slug,release_date,modality,source_url,provenance,detected_at_utc,detail_url
 claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,anthropic,2026-12-21T00:00:00.000Z,"text, code",https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6,reviewed:provider,2026-12-22T03:22:21.777Z,https://aikillswhat.com/models/claude-sonnet-5-6
 claude-opus-5-6,Claude Opus 5.6,Anthropic,anthropic,2026-12-21T00:00:00.000Z,"text, code",https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6,reviewed:provider,2026-12-22T03:22:21.741Z,https://aikillswhat.com/models/claude-opus-5-6
@@ -70,6 +70,7 @@ alphafold-3,AlphaFold 3,Google DeepMind,google,2024-05-08T00:00:00.000Z,scientif
 mobile-aloha,Mobile ALOHA,Stanford University,stanford,2024-01-04T00:00:00.000Z,robotics,https://mobile-aloha.github.io/,seed:provider-announcements,2026-09-29T19:47:24.453Z,https://aikillswhat.com/models/mobile-aloha
 whisper-large-v3,Whisper large-v3,OpenAI,openai,2023-11-06T00:00:00.000Z,audio,https://huggingface.co/openai/whisper-large-v3,seed:provider-announcements,2026-09-29T19:47:24.453Z,https://aikillswhat.com/models/whisper-large-v3
 rt-2,RT-2 (Vision-Language-Action),Google DeepMind,google,2023-07-28T00:00:00.000Z,robotics,https://deepmind.google/discover/blog/rt-2-new-model-translates-vision-and-language-into-action/,seed:provider-announcements,2026-09-29T19:47:24.453Z,https://aikillswhat.com/models/rt-2
+facebook-stem-fission,stem-fission,Meta,meta,,audio,https://huggingface.co/facebook/stem-fission,hub:publisher,2027-01-01T19:26:05.044Z,https://aikillswhat.com/models/facebook-stem-fission
 google-magenta-realtime-3,magenta-realtime-3,Google,google,,audio,https://huggingface.co/google/magenta-realtime-3,hub:publisher,2027-01-01T00:22:48.758Z,https://aikillswhat.com/models/google-magenta-realtime-3
 gemini-3-1-pro,Gemini 3.1 Pro,Google DeepMind,google-deepmind,,"text, code",https://deepmind.google/models/model-cards/gemini-3-1-pro/,catalog:provider,2026-12-31T23:24:06.222Z,https://aikillswhat.com/models/gemini-3-1-pro
 gemini-3-5-audio,Gemini 3.5 Audio,Google DeepMind,google-deepmind,,"speech, audio",https://deepmind.google/models/model-cards/gemini-3-5-audio/,catalog:provider,2026-12-31T23:24:06.222Z,https://aikillswhat.com/models/gemini-3-5-audio
