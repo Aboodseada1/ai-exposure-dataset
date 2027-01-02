@@ -3,7 +3,7 @@
 # Score = composite of task automation, model capability, adoption and labor-market evidence.
 # Not a prediction of job losses; task statements (c) O*NET OnLine, U.S. Department of Labor (CC BY 4.0).
 # Scores by aikillswhat.com - methodology: https://aikillswhat.com/methodology
-# Generated 2027-01-02T14:34:34.069Z - 923 rows
+# Generated 2027-01-02T14:43:19.266Z - 923 rows
 slug,title,soc_code,category,industry,ai_exposure_score,score_delta,evidence_count,core_task_count,task_coverage,employment_bls,median_wage_usd_bls,bls_oews_year,score_calculated_at_utc,detail_url
 correspondence-clerks,Correspondence Clerks,43-4021.00,General,Cross-industry,80,0,0,7,1,4290,46800,2025,2027-01-02T13:59:19.451Z,https://aikillswhat.com/jobs/correspondence-clerks
 reservation-and-transportation-ticket-agents-and-travel-clerks,Reservation and Transportation Ticket Agents and Travel Clerks,43-4181.00,General,Cross-industry,74,0,0,6,1,118710,44390,2025,2027-01-02T13:59:19.455Z,https://aikillswhat.com/jobs/reservation-and-transportation-ticket-agents-and-travel-clerks
@@ -16,7 +16,7 @@ wind-energy-engineers,Wind Energy Engineers,17-2199.10,General,Cross-industry,68
 credit-analysts,Credit Analysts,13-2041.00,General,Cross-industry,67,0,0,7,1,64390,83510,2025,2027-01-02T13:59:19.006Z,https://aikillswhat.com/jobs/credit-analysts
 marketing-copywriter,Copy Writers,,"Arts, design & media",Sales & marketing,67,0,5,3,1,,,,2027-01-02T13:59:18.621Z,https://aikillswhat.com/jobs/marketing-copywriter
 billing-and-posting-clerks,Billing and Posting Clerks,43-3021.00,General,Cross-industry,66,0,0,7,1,404060,48500,2025,2027-01-02T13:59:19.447Z,https://aikillswhat.com/jobs/billing-and-posting-clerks
-bookkeeping-clerk,"Bookkeeping, Accounting, and Auditing Clerks",43-3031.00,Office & administrative support,Financial services,66,0,3,13,1,1373680,50670,2025,2027-01-02T14:21:47.910Z,https://aikillswhat.com/jobs/bookkeeping-clerk
+bookkeeping-clerk,"Bookkeeping, Accounting, and Auditing Clerks",43-3031.00,Office & administrative support,Financial services,66,0,3,13,1,1373680,50670,2025,2027-01-02T14:36:56.896Z,https://aikillswhat.com/jobs/bookkeeping-clerk
 tax-examiners-and-collectors-and-revenue-agents,"Tax Examiners and Collectors, and Revenue Agents",13-2081.00,General,Cross-industry,66,0,0,6,1,56610,62370,2025,2027-01-02T13:59:19.028Z,https://aikillswhat.com/jobs/tax-examiners-and-collectors-and-revenue-agents
 data-scientist,Data Scientists,15-2051.00,Computer & mathematical,Software & technology,65,0,8,15,1,262440,120230,2025,2027-01-02T13:59:18.546Z,https://aikillswhat.com/jobs/data-scientist
 medical-records-technician,Medical Records and Health Information Technicians,,Healthcare support,Healthcare,64,0,2,5,1,,,,2027-01-02T13:59:18.653Z,https://aikillswhat.com/jobs/medical-records-technician
@@ -442,7 +442,7 @@ childcare-workers,Childcare Workers,39-9011.00,General,Cross-industry,,,,19,0,51
 chiropractors,Chiropractors,29-1011.00,General,Cross-industry,,,,13,0,39630,79200,2025,,https://aikillswhat.com/jobs/chiropractors
 choreographers,Choreographers,27-2032.00,General,Cross-industry,,,,17,0,2860,55310,2025,,https://aikillswhat.com/jobs/choreographers
 cleaners-of-vehicles-and-equipment,Cleaners of Vehicles and Equipment,53-7061.00,General,Cross-industry,,,,15,0,380430,35830,2025,,https://aikillswhat.com/jobs/cleaners-of-vehicles-and-equipment
-cleaning-washing-and-metal-pickling-equipment-operators-and-tenders,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",51-9192.00,General,Cross-industry,,,,8,0.25,14760,43530,2025,,https://aikillswhat.com/jobs/cleaning-washing-and-metal-pickling-equipment-operators-and-tenders
+cleaning-washing-and-metal-pickling-equipment-operators-and-tenders,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",51-9192.00,General,Cross-industry,,,,8,0.625,14760,43530,2025,,https://aikillswhat.com/jobs/cleaning-washing-and-metal-pickling-equipment-operators-and-tenders
 clergy,Clergy,21-2011.00,General,Cross-industry,,,,21,0,57200,60810,2025,,https://aikillswhat.com/jobs/clergy
 clinical-and-counseling-psychologists,Clinical and Counseling Psychologists,19-3033.00,General,Cross-industry,,,,27,0,75990,100580,2025,,https://aikillswhat.com/jobs/clinical-and-counseling-psychologists
 clinical-neuropsychologists,Clinical Neuropsychologists,19-3039.03,General,Cross-industry,,,,18,0,,,,,https://aikillswhat.com/jobs/clinical-neuropsychologists
